@@ -1,0 +1,7 @@
+# Dependencies for the CastSeg MCP server.
+# This service only translates protocol, it does not load the model,
+# so torch / CUDA are NOT required here.
+# Inference-side dependencies (../defect_api.py) live in ../requirements_api.txt.
+# Install: pip install -r requirements.txt
+mcp>=1.2,<3
+httpx>=0.27
