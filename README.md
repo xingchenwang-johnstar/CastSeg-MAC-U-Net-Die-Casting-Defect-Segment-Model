@@ -470,10 +470,3 @@ Example grading table — **illustrative only**, replace it with your own standa
   threshold conservative and review borderline parts.
 - The API is unauthenticated by design; deploy it on a trusted network.
 
----
-
-## 15. Dataset
-
-The `xidata/` sample set used for the figures is not part of the two component
-folders. Point the tools at your own images; `--selftest` falls back to the first
-`xidata/val/images/*.png` if present, or use `CASTSEG_SELFTEST_IMAGE`.
