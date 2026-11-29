@@ -1,0 +1,12 @@
+# Dependencies for the CastSeg defect-inspection API.
+# Install: pip install -r requirements.txt
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+httpx>=0.27
+numpy>=1.24
+pillow>=10.0
+torch>=2.0
+# h5py is only needed when loading Keras .h5/.keras weights; it is NOT required
+# for the bundled torch_teacher_unet.pth checkpoint.
+# h5py>=3.8
