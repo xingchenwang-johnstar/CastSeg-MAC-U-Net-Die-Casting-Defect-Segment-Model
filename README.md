@@ -470,3 +470,4 @@ Example grading table — **illustrative only**, replace it with your own standa
   threshold conservative and review borderline parts.
 - The API is unauthenticated by design; deploy it on a trusted network.
 
+## This project is licensed under the CC BY-NC 4.0 License — see the LICENSE file for details.
